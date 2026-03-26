@@ -13,3 +13,10 @@ console.log(a+" - " + b + " = " + (a-b));
 console.log(a+" * " + b + " = " + (a*b));
 console.log(a+" / " + b + " = " + (a/b));
 
+
+function addTask(){
+    let task = document.getElementById("taskInput").value;
+    let Li = document.getElementById("Li");
+    Li.textContent = task;
+    document.getElementById("task").appendChild(Li);
+}

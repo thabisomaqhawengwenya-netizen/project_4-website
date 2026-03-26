@@ -180,8 +180,10 @@ a{
     gap: 110px;
     background: #FAFAFA;
     text-align: left;
+    padding-top:20px;
+    padding-bottom: 20px;
 }
-
+/* this is my form section */
 .form{
     display: flex;
     align-items: center;
@@ -191,13 +193,14 @@ a{
     gap:40px;
     background:#F4A340;
 }
-
+/* form action buttons */
 .form-action{
     display: flex;
     align-items: center;
     justify-content: center;
     gap: 20px;
 }
+/* send button */
 .btnSEND{
     display: inline-flex;
     align-items: center;
@@ -210,6 +213,7 @@ a{
     font-weight: bolder;
     border-radius: 25px;
 }
+/* form heading */
 .form-inner h2{
     font-size: 30px;
     line-height: 1.2;
@@ -218,6 +222,7 @@ a{
     padding-bottom: 35px;
     color:#ffffff;
 }
+/* form inputs */
 .form-inner input[type="text"],.form-inner input[type="email"]{
     width: 160px;
     height: 25px;
@@ -225,15 +230,17 @@ a{
     border: none;
     spacing: 0;
 }
+/* email input */
 .form-inner input[type="email"]{
     border-top-right-radius: 35px;
     border-bottom-right-radius: 35px;
 }
+/* text input */
 .form-inner input[type="text"]{
     border-top-left-radius: 35px;
     border-bottom-left-radius: 35px;
 }
-
+/* footer */
 footer{
     display:flex;
     align-items: center;
@@ -242,6 +249,7 @@ footer{
     padding: 50px;
     background: #4A4A4A;
 }
+/* footer links */
 b{
     display :inline-flex;
     align-items: center;
@@ -249,6 +257,7 @@ b{
     color: #AEAEAE;
     font-weight: bold; 
 } 
+/* footer menu items */
 .menu-items2{
 display: flex;
 list-style: none;
@@ -261,11 +270,13 @@ flex-direction: row;
 flex-wrap: wrap;
 color: #AEAEAE;
 }
+/* footer inner */
 .footer-inner p{
     font-size: 16px;
     color: #AEAEAE;
     font-weight: bold;
 }
+/* brand */
 .brand{
     color: grey;
 }
